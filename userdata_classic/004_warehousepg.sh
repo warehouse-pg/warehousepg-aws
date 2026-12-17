@@ -155,7 +155,7 @@ install_pxf()
 {
 	su -l ${ADMIN} -c "pxf cluster stop" || true
 
-	PXF_DIR="/usr/local/edb-whpg7-pxf"
+	PXF_DIR="/usr/edb/whpg7-pxf/"
 	PXF_CONF="${PXF_DIR}/conf"
 	JAVA_HOME="/usr/lib/jvm/jre-17-openjdk"
 
@@ -185,6 +185,7 @@ install_pgaa()
 setup_s3()
 {
 	pxf_profile="/usr/local/edb-whpg7-pxf/servers/default/s3-site.xml"
+	pxf_profile="/usr/edb/whpg7-pxf/servers/default/s3-site.xml"
 	echo "<?xml version=\"1.0\" encoding=\"UTF-8\"?>" > ${pxf_profile}
 	echo "<configuration>" >> ${pxf_profile}
 	echo "  <property>" >> ${pxf_profile}

@@ -282,7 +282,7 @@ get_edb_binaries()
 	curl -1sSLf "https://downloads.enterprisedb.com/${EDB_SUBSCRIPTION_TOKEN}/analytics/setup.rpm.sh" | sudo -E bash
 	dnf install -y warehouse-pg-7 warehouse-pg-clients whpg-backup edb-whpg7-pxf edb-whpg7-pgaa edb-whpg7-madlib java
 	chown ${ADMIN}:${ADMIN} -R /usr/edb/whpg7
-	chown ${ADMIN}:${ADMIN} -R /usr/local/edb-whpg7-pxf
+	chown ${ADMIN}:${ADMIN} -R /usr/edb/whpg7-pxf/
 }
 
 setup_admin
